@@ -88,6 +88,25 @@ html[data-type="place"] {
   object-fit: cover;
   display: block;
 }
+.hubs-grid {
+  row-gap: var(--s-6);
+}
+.hub-card {
+  background: var(--g-alt);
+  padding: var(--s-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  justify-content: space-between;
+}
+.hub-card h3 {
+  font-size: var(--t-card);
+  line-height: 1.35;
+  margin: 0;
+}
+.hub-card p {
+  margin: 0;
+}
 @media (max-width: 1023px) {
   .offer-pair {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -159,7 +178,7 @@ html[data-type="place"] {
       </div>
       <div class="nav__item"><a class="nav__link" href="#visit">造訪場域</a></div>
       <div class="nav__item"><a class="nav__link" href="#place">產區場域</a></div>
-      <div class="nav__item"><a class="nav__link" href="#story">合作社理念</a></div>
+      <div class="nav__item"><a class="nav__link" href="#hubs">四大據點</a></div>
       <div class="nav__item"><a class="nav__link" href="#news">新聞報導</a></div>
     </nav>
     <div class="nav__actions">
@@ -289,6 +308,52 @@ html[data-type="place"] {
     <div class="wrap">
       <p class="t-label">圖南雲耕的承諾</p>
       <p class="mo-wh__text">承載古坑百年咖啡記憶，我們以合作社為平台，串聯在地小農、標準化後製與食農教育，讓每一杯<strong>古坑咖啡</strong>都支持地方農業永續與在地就業。</p>
+    </div>
+  </section>
+
+  <section class="section" id="hubs" aria-labelledby="hubs-h">
+    <div class="wrap">
+      <div class="section-head--split">
+        <div>
+          <h2 id="hubs-h">四大部會共好實踐據點</h2>
+          <p>對接農業部、環境部、教育部（青聚點）與勞動部（5050 計畫），建構古坑咖啡永續與在地培力基地。</p>
+        </div>
+        <a class="link" href="#booking">預約參訪與計畫合作<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="grid hubs-grid">
+        <article class="hub-card span-6">
+          <div class="stack-3">
+            <p class="t-label">農業部・食農教育</p>
+            <h3>從果實到杯中的產地食農課</h3>
+            <p>結合古坑偏鄉小學特色課程（每學期 6 場以上）與「從果實到杯中」導覽實作，帶領大眾認識產銷履歷與不同海拔的古坑咖啡風味。</p>
+          </div>
+          <div><a class="link" href="#booking">預約食農體驗<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+        </article>
+        <article class="hub-card span-6 start-7">
+          <div class="stack-3">
+            <p class="t-label">環境部・環境教育</p>
+            <h3>咖啡副產物零廢棄循環示範</h3>
+            <p>延續環境部咖啡「循環經濟」示範基地經驗，將果皮與咖啡渣轉化為果皮茶、除臭包與栽培介質，推動 DIY 手作與企業減廢教育。</p>
+          </div>
+          <div><a class="link" href="#booking">洽詢環境教育課程<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+        </article>
+        <article class="hub-card span-6">
+          <div class="stack-3">
+            <p class="t-label">教育部・青年學習據點（青聚點）</p>
+            <h3>產學共創與返鄉青年實作基地</h3>
+            <p>串聯嘉義大學、雲林科大、虎尾科大與中正大學 USR 團隊，提供青年見習智慧後製、產品開發、數位行銷與短影音策展的實戰場域。</p>
+          </div>
+          <div><a class="link" href="#booking">預約青年見學合作<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+        </article>
+        <article class="hub-card span-6 start-7">
+          <div class="stack-3">
+            <p class="t-label">勞動部・中高齡微工作據點（5050 計畫）</p>
+            <h3>彈性工時培力與第二專長養成</h3>
+            <p>提供中高齡者與二度就業婦女友善微工作崗位，透過 60 小時後製、吧檯沖煮與導覽培訓，輔導考取丙級技術士證照並協助穩定就業。</p>
+          </div>
+          <div><a class="link" href="#booking">諮詢培力與微工作<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+        </article>
+      </div>
     </div>
   </section>
 
