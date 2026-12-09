@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="zh-Hant" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>圖南雲耕：古坑咖啡生產合作社、後製代工與咖啡館</title>
+<meta name="description" content="有限責任台灣圖南雲耕咖啡生產合作社位於雲林古坑新庄村，提供咖啡後製代工、產銷履歷輔導、自有品牌咖啡豆與食農教育體驗。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="圖南雲耕：古坑咖啡生產合作社、後製代工與咖啡館">
+<meta property="og:description" content="雲林古坑新庄村共好平台，提供 150 元/公斤後製代工、產銷履歷輔導與 500 元食農體驗。">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f3ec">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Outfit:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f7f3ec; --p-surface: #ede6da; --p-ink: #2a2622; --p-muted: #665e55;
+  --p-accent: #7a4a2c; --p-accent-ink: #ffffff; --p-action: #7a4a2c; --p-action-ink: #ffffff;
+  --p-inv-bg: #2a2622; --p-inv-surface: #36322e; --p-inv-ink: #f7f3ec; --p-inv-muted: #a29e98;
+  --p-inv-accent: #f7f3ec; --p-inv-accent-ink: #2a2622; --p-inv-action: #f7f3ec; --p-inv-action-ink: #2a2622;
+  --font-display: "Outfit", "Noto Sans TC", system-ui, sans-serif;
+  --font-text: "Outfit", "Noto Sans TC", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+}
+html[data-type="place"] {
+  --r-lg: 0;
+  --r-md: 0;
+  --r-sm: 2px;
+  --r-btn: 2px;
+}
+.rows .rows__name small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  font-size: var(--t-small);
+}
+.type-moment {
+  font: var(--display-weight) clamp(36px, 5vw, 72px)/1.06 var(--font-display);
+  letter-spacing: -0.02em;
+  margin: var(--s-2) 0 var(--s-6);
+}
+.offer-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-5);
+  align-items: start;
+}
+.offer-pair__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+.place-row {
+  align-items: stretch;
+}
+.place-card {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+}
+.place-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.booking-photo {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.booking-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 1023px) {
+  .offer-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s-4);
+  }
+}
+@media (max-width: 639px) {
+  .offer-pair {
+    grid-template-columns: 1fr;
+    gap: var(--s-4);
+  }
+  .offer-pair__img {
+    aspect-ratio: 4 / 3;
+  }
+  .place-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s-3);
+  }
+  .place-card {
+    aspect-ratio: 4 / 3;
+  }
+  .place-row .place-card:nth-child(3) {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9;
+  }
+  .close__media {
+    aspect-ratio: 4 / 3;
+    height: auto;
+  }
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+</head>
+<body>
+<!-- type: place
+     deal: hero place, nav nav-cards, footer footer-visit, close close-photo, rhythm space, buttons block, mark leaf, offer pair, place trio, type-moment address
+     moments: picture-develops (#place), word-highlight (#story) -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">跳至主要內容</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="leaf" aria-hidden="true"></span>圖南雲耕</a>
+    <nav class="nav__links" aria-label="主導覽">
+      <div class="nav__item">
+        <a class="nav__link" href="#offer">商品與代工 <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#offer">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-m28989985-1200.webp" width="1200" height="857" alt="義式無底手把萃取濃縮咖啡" fetchpriority="low" data-source="library-057" data-subject="bar"></div>
+              <span class="t-card">咖啡館與飲品</span>
+              <span class="t-small muted">古坑在地莊園單品手沖與義式飲品</span>
+            </a>
+            <a class="menu-card span-4" href="#place">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-m147143898-1200.webp" width="1200" height="800" alt="烘焙取樣棒上的新鮮烘焙咖啡豆" fetchpriority="low" data-source="library-057" data-subject="roast"></div>
+              <span class="t-card">標準化後製代工</span>
+              <span class="t-small muted">水洗、蜜處理、日曬與品質分級</span>
+            </a>
+            <a class="menu-card span-4" href="#booking">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-m61714648-960.webp" width="960" height="1433" alt="木質吧檯上手沖壺注入濃縮咖啡" fetchpriority="low" data-source="library-057" data-subject="hands"></div>
+              <span class="t-card">食農教育體驗</span>
+              <span class="t-small muted">從果實到杯中導覽與手沖烘豆實作</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#visit">造訪場域</a></div>
+      <div class="nav__item"><a class="nav__link" href="#place">產區場域</a></div>
+      <div class="nav__item"><a class="nav__link" href="#story">合作社理念</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#booking">預約場域體驗</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="開啟選單">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill>
+      <source media="(max-width: 639px)" srcset="assets/img/photo-m189498721-780x975.webp 780w" sizes="100vw">
+      <img src="assets/img/photo-m189498721.webp" srcset="assets/img/photo-m189498721-500.webp 500w, assets/img/photo-m189498721-960.webp 960w, assets/img/photo-m189498721-1280.webp 1280w, assets/img/photo-m189498721.webp 1920w" sizes="100vw" width="1920" height="1280" alt="木質吧檯旁端送咖啡飲品的咖啡館場景" fetchpriority="high" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 45% 60%">
+    </picture>
+    <div class="wrap">
+      <div class="hero-text">
+        <div class="hero__text">
+          <h1 id="hero-h">古坑咖啡生產合作社與咖啡館</h1>
+          <p class="hero__lead">雲林古坑新庄村共好平台，提供 150 元/公斤後製代工、產銷履歷輔導與 500 元食農體驗。</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#booking">預約場域體驗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">造訪合作社咖啡館</h2>
+      <p class="type-moment">新庄村，雲林古坑</p>
+      <div class="grid grid--top">
+        <div class="visit span-6">
+          <div class="visit__cols">
+            <div class="visit__col stack-4">
+              <address class="visit__address">雲林縣古坑鄉新庄村<br>合作社咖啡加工場暨咖啡館</address>
+              <a class="link" href="#booking">預約團體導覽</a>
+            </div>
+            <div class="visit__col">
+              <dl class="hours" data-tz="Asia/Taipei" data-assumed>
+                <dt data-days="mon-fri">週一至週五</dt><dd>08:00–17:00</dd>
+                <dt data-days="sat,sun">週六及週日</dt><dd>預約開放導覽</dd>
+              </dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            <li><span>產銷履歷輔導</span><span>合作驗證面積邁向 9 公頃</span></li>
+            <li><span>場域體驗預約</span><span>團體 10 人以上可預約包場</span></li>
+          </ul>
+        </div>
+        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.33">
+          <img src="assets/img/photo-m61713103.webp" srcset="assets/img/photo-m61713103.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="853" alt="溫潤燈光下電子秤上正在滴濾的玻璃手沖壺與手沖架" loading="lazy" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 58% 45%">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="offer" style="--hm: 2" aria-labelledby="offer-h">
+    <div class="wrap">
+      <div class="section-head--split">
+        <div>
+          <h2 id="offer-h">自有品牌與循環商品</h2>
+          <p>嚴選古坑產區鮮果後製，並將果皮與咖啡渣轉化為循環商品。</p>
+        </div>
+        <a class="link" href="#booking">預約體驗與代工<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-3">
+          <p class="t-label">圖南雲耕咖啡商品</p>
+          <ul class="rows">
+            <li><span class="rows__name">古坑熟豆<small>招牌綜合或單一莊園 227g</small></span><span class="rows__value">NT$ 480</span></li>
+            <li><span class="rows__name">古坑濾掛咖啡<small>充氮保鮮 10g × 10 入</small></span><span class="rows__value">NT$ 350</span></li>
+            <li><span class="rows__name">圖南雲耕禮盒<small>熟豆半磅與濾掛十入</small></span><span class="rows__value">NT$ 880</span></li>
+            <li><span class="rows__name">冷萃咖啡包<small>隨身浸泡 6 入裝</small></span><span class="rows__value">NT$ 280</span></li>
+            <li><span class="rows__name">古坑精品生豆<small>產地分級精選 500g</small></span><span class="rows__value">NT$ 400</span></li>
+          </ul>
+        </div>
+        <div class="span-3 start-4">
+          <p class="t-label">循環副產物與代工</p>
+          <ul class="rows">
+            <li><span class="rows__name">咖啡果皮茶<small>日曬乾燥果皮 50g</small></span><span class="rows__value">NT$ 250</span></li>
+            <li><span class="rows__name">咖啡渣除臭包<small>不織布透氣 3 入組</small></span><span class="rows__value">NT$ 180</span></li>
+            <li><span class="rows__name">咖啡渣栽培介質<small>循環堆肥配方 2kg</small></span><span class="rows__value">NT$ 150</span></li>
+            <li><span class="rows__name">後製加工代工<small>水洗、蜜處理、日曬（每公斤）</small></span><span class="rows__value">NT$ 150</span></li>
+            <li><span class="rows__name">從果實到杯中<small>產地導覽與手沖實作（每人）</small></span><span class="rows__value">NT$ 500</span></li>
+          </ul>
+        </div>
+        <div class="span-6 start-7 offer-pair">
+          <a class="trio-item" href="#booking">
+            <img class="offer-pair__img" src="assets/img/photo-m147143943.webp" srcset="assets/img/photo-m147143943.webp 1280w" sizes="(max-width: 639px) 100vw, 25vw" width="1280" height="853" alt="剛出爐的烘焙咖啡豆落入冷卻盤攪拌降溫" loading="lazy" decoding="async" data-source="library-057" data-subject="roast" style="object-position: 42% 55%">
+          </a>
+          <a class="trio-item" href="#booking">
+            <img class="offer-pair__img" src="assets/img/photo-m62054123.webp" srcset="assets/img/photo-m62054123.webp 1280w" sizes="(max-width: 639px) 100vw, 25vw" width="1280" height="853" alt="雙手在寬竹篩中挑揀咖啡生豆進行分級" loading="lazy" decoding="async" data-source="library-057" data-subject="roast" style="object-position: 25% 35%">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="place" aria-labelledby="place-h">
+    <div class="wrap">
+      <div class="section-head--split">
+        <div>
+          <h2 id="place-h">產區共好與標準化後製</h2>
+          <p>串聯古坑平地 200 公尺至石壁 1,000 公尺山區莊園，建立穩定批次品質與透明追溯紀錄。</p>
+        </div>
+        <a class="link" href="#story">閱讀合作社故事<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="grid place-row">
+        <a class="place-card span-4" href="#booking" data-moment="picture-develops">
+          <img src="assets/img/photo-m147143898-1200.webp" srcset="assets/img/photo-m147143898-1200.webp 1200w" sizes="(max-width: 639px) 50vw, 33vw" width="1200" height="800" alt="取樣棒上的新鮮烘焙咖啡豆" loading="lazy" decoding="async" data-source="library-057" data-subject="roast" style="object-position: 45% 50%">
+        </a>
+        <a class="place-card span-4 start-5" href="#offer">
+          <img src="assets/img/photo-m61713028.webp" srcset="assets/img/photo-m61713028.webp 1280w" sizes="(max-width: 639px) 50vw, 33vw" width="1280" height="853" alt="無底手把正流下金黃色濃縮咖啡油脂" loading="lazy" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 60% 50%">
+        </a>
+        <a class="place-card span-4 start-9" href="#booking">
+          <img src="assets/img/photo-m147143894-1200.webp" srcset="assets/img/photo-m147143894-1200.webp 1200w" sizes="(max-width: 639px) 100vw, 33vw" width="1200" height="800" alt="烘豆機取樣棒檢視烘焙中段的生豆色澤" loading="lazy" decoding="async" data-source="library-057" data-subject="roast" style="object-position: 50% 50%">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="story" data-moment="word-highlight" aria-label="合作社理念">
+    <div class="wrap">
+      <p class="t-label">圖南雲耕的承諾</p>
+      <p class="mo-wh__text">承載古坑百年咖啡記憶，我們以合作社為平台，串聯在地小農、標準化後製與食農教育，讓每一杯<strong>古坑咖啡</strong>都支持地方農業永續與在地就業。</p>
+    </div>
+  </section>
+
+  <section class="section" id="booking" aria-labelledby="booking-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="booking-h">預約場域體驗與代工洽詢</h2>
+        <p>提供「從果實到杯中」半日遊、偏鄉學校食農教育及企業 ESG 減廢合作，來信後一個工作日內回覆。</p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6">
+          <form class="form" action="mailto:hello@tunancoffee.example" method="post" enctype="text/plain" data-endpoint="" data-sent="您的場域體驗預約已送出，我們將於一個工作日內與您聯繫。" novalidate>
+            <div class="field">
+              <label for="f-name">聯絡姓名</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+              <p class="field__error" id="f-name-err" hidden>請填寫您的聯絡姓名。</p>
+            </div>
+            <div class="field">
+              <label for="f-email">電子郵件</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+              <p class="field__error" id="f-email-err" hidden>請填寫含有 @ 的電子郵件地址。</p>
+            </div>
+            <div class="field">
+              <label for="f-date">期望日期</label>
+              <input id="f-date" name="date" type="text" autocomplete="off" required aria-describedby="f-date-err">
+              <p class="field__error" id="f-date-err" hidden>請填寫您期望造訪或洽詢的日期。</p>
+            </div>
+            <div class="field">
+              <label for="f-guests">參加人數或洽詢項目</label>
+              <input id="f-guests" name="guests" type="text" autocomplete="off" required aria-describedby="f-guests-err">
+              <p class="field__error" id="f-guests-err" hidden>請填寫預計人數或後製代工需求。</p>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn--primary" type="submit">預約場域體驗</button>
+            </div>
+            <p class="form__status" role="status" data-form-status></p>
+            <p class="t-small muted">我們將於一個工作日內回覆確認場次與細節。</p>
+          </form>
+        </div>
+        <figure class="booking-photo span-6 start-7">
+          <img src="assets/img/photo-m187311853-1200.webp" srcset="assets/img/photo-m187311853-1200.webp 1200w" sizes="(max-width: 1023px) 100vw, 50vw" width="1200" height="800" alt="咖啡師雙手壓填咖啡粉準備萃取" loading="lazy" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 58% 50%">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--visit" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h">來古坑喝一杯在地咖啡</h2>
+          <p class="t-lead">從產地小農到杯中風味，歡迎預約造訪合作社咖啡館。</p>
+        </div>
+        <a class="btn btn--primary" href="#booking">預約場域體驗<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media">
+        <img src="assets/img/photo-c141.webp" srcset="assets/img/photo-c141.webp 1280w" sizes="(max-width: 639px) 100vw, 1200px" width="1280" height="853" alt="雙手捧著深色咖啡杯倒入溫熱鮮奶" loading="lazy" decoding="async" data-source="library-057" data-subject="hands" style="object-position: 35% 55%">
+      </div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <address class="footer__address">雲林縣古坑鄉新庄村</address>
+          <p><a class="link" href="#booking">預約場域導覽</a></p>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <h3>場域開放時間</h3>
+          <dl class="hours" data-tz="Asia/Taipei" data-assumed>
+            <dt data-days="mon-fri">週一至週五</dt><dd>08:00–17:00</dd>
+            <dt data-days="sat,sun">週六及週日</dt><dd>預約開放導覽</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 有限責任台灣圖南雲耕咖啡生產合作社 &nbsp; <a href="privacy.html">隱私權政策</a></span>
+        <div class="socials"></div>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="快速動作">
+  <a class="btn btn--primary" href="#booking">預約場域體驗</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
