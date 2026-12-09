@@ -160,6 +160,7 @@ html[data-type="place"] {
       <div class="nav__item"><a class="nav__link" href="#visit">造訪場域</a></div>
       <div class="nav__item"><a class="nav__link" href="#place">產區場域</a></div>
       <div class="nav__item"><a class="nav__link" href="#story">合作社理念</a></div>
+      <div class="nav__item"><a class="nav__link" href="#news">新聞報導</a></div>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" href="#booking">預約場域體驗</a>
@@ -291,41 +292,72 @@ html[data-type="place"] {
     </div>
   </section>
 
+  <section class="section" id="news" aria-labelledby="news-h">
+    <div class="wrap">
+      <div class="section-head--split">
+        <div>
+          <h2 id="news-h">新聞報導與產學紀錄</h2>
+          <p>收錄農業部農業試驗所觀摩成果與媒體對圖南雲耕咖啡生產合作社之專題報導。</p>
+        </div>
+        <a class="link" href="https://www.facebook.com/100067599881556/posts/1472541255009190/" target="_blank" rel="noopener">查看最新農試所貼文<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-7">
+          <ul class="rows">
+            <li>
+              <span class="rows__name">
+                <a class="link" href="https://www.facebook.com/100067599881556/posts/1472541255009190/" target="_blank" rel="noopener">農業部農業試驗所｜科研落地，共創農業新價值</a>
+                <small>李紅曦所長率一級主管參訪圖南雲耕，實地見證一貫化後製系統、副產物技轉「櫻桃果原味果蜜露」及生豆標準化技術，導入後 SCA 杯測分數由 82.7 分提升至 86.3 分。</small>
+              </span>
+              <span class="rows__value">最新焦點</span>
+            </li>
+            <li>
+              <span class="rows__name">
+                自由時報・工商時報｜引進全國首套「咖啡一貫化自動機組」
+                <small>於古坑設置自動化脫皮、篩選、發酵與烘乾系統，將傳統 14 天後製工時大幅縮短至 2 天，降低不良豆比例並提升國產精品咖啡產能。</small>
+              </span>
+              <span class="rows__value">產業升級</span>
+            </li>
+            <li>
+              <span class="rows__name">
+                環境部示範基地｜咖啡「循環經濟」與副產物全利用
+                <small>理事主席王瀅惠與監事主席賴謙旗出席環境部咖啡循環經濟示範基地記者會，結合農試所研發將果皮、咖啡渣轉化為果皮茶與除臭栽培介質。</small>
+              </span>
+              <span class="rows__value">永續循環</span>
+            </li>
+            <li>
+              <span class="rows__name">
+                產區共好｜榮民返鄉創業，集結全台 12 縣市小農推動產銷履歷
+                <small>以全國十大優良農業產銷班（古坑第 12 班）為根基成立生產合作社，推動中興大學產銷履歷驗證與智慧灌溉、微氣候監測觀摩會。</small>
+              </span>
+              <span class="rows__value">小農共好</span>
+            </li>
+          </ul>
+        </div>
+        <figure class="booking-photo span-5 start-8">
+          <img src="assets/img/photo-m147143894-1200.webp" srcset="assets/img/photo-m147143894-1200.webp 1200w" sizes="(max-width: 1023px) 100vw, 42vw" width="1200" height="800" alt="咖啡烘焙取樣檢視生豆色澤與品質分級" loading="lazy" decoding="async" data-source="library-057" data-subject="roast" style="object-position: 50% 50%">
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="booking" aria-labelledby="booking-h">
     <div class="wrap">
       <div class="section-head">
         <h2 id="booking-h">預約場域體驗與代工洽詢</h2>
-        <p>提供「從果實到杯中」半日遊、偏鄉學校食農教育及企業 ESG 減廢合作，來信後一個工作日內回覆。</p>
+        <p>提供「從果實到杯中」半日遊、偏鄉學校食農教育及企業 ESG 減廢合作，請透過 Google 表單線上登記。</p>
       </div>
       <div class="grid grid--top">
-        <div class="span-6">
-          <form class="form" action="mailto:hello@tunancoffee.example" method="post" enctype="text/plain" data-endpoint="" data-sent="您的場域體驗預約已送出，我們將於一個工作日內與您聯繫。" novalidate>
-            <div class="field">
-              <label for="f-name">聯絡姓名</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
-              <p class="field__error" id="f-name-err" hidden>請填寫您的聯絡姓名。</p>
-            </div>
-            <div class="field">
-              <label for="f-email">電子郵件</label>
-              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
-              <p class="field__error" id="f-email-err" hidden>請填寫含有 @ 的電子郵件地址。</p>
-            </div>
-            <div class="field">
-              <label for="f-date">期望日期</label>
-              <input id="f-date" name="date" type="text" autocomplete="off" required aria-describedby="f-date-err">
-              <p class="field__error" id="f-date-err" hidden>請填寫您期望造訪或洽詢的日期。</p>
-            </div>
-            <div class="field">
-              <label for="f-guests">參加人數或洽詢項目</label>
-              <input id="f-guests" name="guests" type="text" autocomplete="off" required aria-describedby="f-guests-err">
-              <p class="field__error" id="f-guests-err" hidden>請填寫預計人數或後製代工需求。</p>
-            </div>
-            <div class="btn-row">
-              <button class="btn btn--primary" type="submit">預約場域體驗</button>
-            </div>
-            <p class="form__status" role="status" data-form-status></p>
-            <p class="t-small muted">我們將於一個工作日內回覆確認場次與細節。</p>
-          </form>
+        <div class="span-6 stack-4">
+          <ul class="rows">
+            <li><span class="rows__name">場域體驗預約<small>「從果實到杯中」導覽、手沖與烘豆實作（500 元／人，10 人以上可包場）</small></span><span class="rows__value">預約制</span></li>
+            <li><span class="rows__name">咖啡後製代工<small>鮮果清洗、脫皮、水洗、蜜處理、日曬與分級（150 元／公斤）</small></span><span class="rows__value">產季接單</span></li>
+            <li><span class="rows__name">學校與企業 ESG<small>偏鄉小學食農課程、企業員工志工日與農廢減量認養</small></span><span class="rows__value">專案洽詢</span></li>
+          </ul>
+          <div class="btn-row">
+            <a id="google-form-link" class="btn btn--primary" href="https://docs.google.com/forms/" target="_blank" rel="noopener">前往填寫 Google 預約表單<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          </div>
+          <p class="t-small muted">點擊按鈕將開啟 Google 預約表單，送出後專案經理將於一個工作日內回覆確認。</p>
         </div>
         <figure class="booking-photo span-6 start-7">
           <img src="assets/img/photo-m187311853-1200.webp" srcset="assets/img/photo-m187311853-1200.webp 1200w" sizes="(max-width: 1023px) 100vw, 50vw" width="1200" height="800" alt="咖啡師雙手壓填咖啡粉準備萃取" loading="lazy" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 58% 50%">
